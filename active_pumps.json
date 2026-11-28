@@ -27,27 +27,6 @@
     "timestamp": 1795669965264,
     "isRiskFree": false
   },
-  "DOGEUSDT": {
-    "symbol": "DOGEUSDT",
-    "entryPrice": 0.05657,
-    "openTime": "2026-11-26T06:03:13.878Z",
-    "timestamp": 1795672993878,
-    "isRiskFree": true
-  },
-  "SOLUSDT": {
-    "symbol": "SOLUSDT",
-    "entryPrice": 70.7,
-    "openTime": "2026-11-26T06:03:16.022Z",
-    "timestamp": 1795672996022,
-    "isRiskFree": true
-  },
-  "HYPEUSDT": {
-    "symbol": "HYPEUSDT",
-    "entryPrice": 64.32,
-    "openTime": "2026-11-28T01:17:59.898Z",
-    "timestamp": 1795828679898,
-    "isRiskFree": false
-  },
   "SKHYBUSDT": {
     "symbol": "SKHYBUSDT",
     "entryPrice": 119.04,
