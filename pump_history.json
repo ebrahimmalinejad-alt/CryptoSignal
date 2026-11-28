@@ -6458,5 +6458,15 @@
     "openTime": "2026-11-28T01:17:59.898Z",
     "closeTime": "2026-11-28T14:45:49.261Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "WBTCUSDT",
+    "type": "BUY",
+    "entryPrice": 60793.54,
+    "exitPrice": 59273.5,
+    "pnlPercent": -2.5,
+    "openTime": "2026-11-26T03:36:43.878Z",
+    "closeTime": "2026-11-28T15:36:11.176Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
