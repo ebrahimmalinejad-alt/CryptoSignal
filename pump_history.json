@@ -6418,5 +6418,15 @@
     "openTime": "2026-11-27T03:04:43.761Z",
     "closeTime": "2026-11-28T05:09:39.228Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "ENAUSDT",
+    "type": "BUY",
+    "entryPrice": 0.1034,
+    "exitPrice": 0.1004,
+    "pnlPercent": -2.9,
+    "openTime": "2026-11-27T18:51:29.719Z",
+    "closeTime": "2026-11-28T14:40:46.141Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]

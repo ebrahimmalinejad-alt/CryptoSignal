@@ -41,13 +41,6 @@
     "timestamp": 1795672996022,
     "isRiskFree": true
   },
-  "ENAUSDT": {
-    "symbol": "ENAUSDT",
-    "entryPrice": 0.1034,
-    "openTime": "2026-11-27T18:51:29.719Z",
-    "timestamp": 1795805489719,
-    "isRiskFree": false
-  },
   "HYPEUSDT": {
     "symbol": "HYPEUSDT",
     "entryPrice": 64.32,
