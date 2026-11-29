@@ -18,7 +18,7 @@
     "entryPrice": 119.04,
     "openTime": "2026-11-28T02:08:26.482Z",
     "timestamp": 1795831706482,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "SOXLBUSDT": {
     "symbol": "SOXLBUSDT",
