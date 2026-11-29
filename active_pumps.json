@@ -68,5 +68,12 @@
     "openTime": "2026-11-29T18:18:17.211Z",
     "timestamp": 1795976297211,
     "isRiskFree": false
+  },
+  "ZECUSDT": {
+    "symbol": "ZECUSDT",
+    "entryPrice": 746.29,
+    "openTime": "2026-11-29T20:24:11.213Z",
+    "timestamp": 1795983851213,
+    "isRiskFree": false
   }
 }
