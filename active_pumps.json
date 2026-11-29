@@ -1,11 +1,4 @@
 {
-  "MUBUSDT": {
-    "symbol": "MUBUSDT",
-    "entryPrice": 619.5,
-    "openTime": "2026-11-26T04:57:32.911Z",
-    "timestamp": 1795669052911,
-    "isRiskFree": true
-  },
   "PAXGUSDT": {
     "symbol": "PAXGUSDT",
     "entryPrice": 3592.14,

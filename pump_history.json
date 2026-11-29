@@ -6468,5 +6468,15 @@
     "openTime": "2026-11-26T03:36:43.878Z",
     "closeTime": "2026-11-28T15:36:11.176Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "MUBUSDT",
+    "type": "BUY",
+    "entryPrice": 619.5,
+    "exitPrice": 652,
+    "pnlPercent": 5.25,
+    "openTime": "2026-11-26T04:57:32.911Z",
+    "closeTime": "2026-11-29T03:50:12.135Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
