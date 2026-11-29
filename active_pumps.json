@@ -40,5 +40,12 @@
     "openTime": "2026-11-29T18:18:08.431Z",
     "timestamp": 1795976288431,
     "isRiskFree": false
+  },
+  "BNBUSDT": {
+    "symbol": "BNBUSDT",
+    "entryPrice": 558.45,
+    "openTime": "2026-11-29T18:18:10.609Z",
+    "timestamp": 1795976290609,
+    "isRiskFree": false
   }
 }
