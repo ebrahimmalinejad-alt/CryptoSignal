@@ -61,5 +61,12 @@
     "openTime": "2026-11-29T18:18:15.132Z",
     "timestamp": 1795976295132,
     "isRiskFree": false
+  },
+  "SOLUSDT": {
+    "symbol": "SOLUSDT",
+    "entryPrice": 72.39,
+    "openTime": "2026-11-29T18:18:17.211Z",
+    "timestamp": 1795976297211,
+    "isRiskFree": false
   }
 }
