@@ -33,5 +33,12 @@
     "openTime": "2026-11-29T18:18:06.288Z",
     "timestamp": 1795976286288,
     "isRiskFree": false
+  },
+  "ETHUSDT": {
+    "symbol": "ETHUSDT",
+    "entryPrice": 1669.33,
+    "openTime": "2026-11-29T18:18:08.431Z",
+    "timestamp": 1795976288431,
+    "isRiskFree": false
   }
 }
