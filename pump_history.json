@@ -6498,5 +6498,55 @@
     "openTime": "2026-11-28T02:08:26.482Z",
     "closeTime": "2026-11-29T17:32:38.584Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "PEPEUSDT",
+    "type": "BUY",
+    "entryPrice": 0.00000351,
+    "exitPrice": 0.00000342,
+    "pnlPercent": -2.56,
+    "openTime": "2026-11-29T16:37:12.215Z",
+    "closeTime": "2026-11-29T23:26:31.445Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "NEARUSDT",
+    "type": "BUY",
+    "entryPrice": 2.97,
+    "exitPrice": 2.892,
+    "pnlPercent": -2.63,
+    "openTime": "2026-11-29T18:13:00.644Z",
+    "closeTime": "2026-11-29T23:26:31.445Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "type": "BUY",
+    "entryPrice": 0.05825,
+    "exitPrice": 0.05658,
+    "pnlPercent": -2.87,
+    "openTime": "2026-11-29T18:18:15.132Z",
+    "closeTime": "2026-11-29T23:26:31.445Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "type": "BUY",
+    "entryPrice": 72.39,
+    "exitPrice": 70.24,
+    "pnlPercent": -2.97,
+    "openTime": "2026-11-29T18:18:17.211Z",
+    "closeTime": "2026-11-29T23:26:31.445Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "ZECUSDT",
+    "type": "BUY",
+    "entryPrice": 746.29,
+    "exitPrice": 725.27,
+    "pnlPercent": -2.82,
+    "openTime": "2026-11-29T20:24:11.213Z",
+    "closeTime": "2026-11-29T23:26:31.445Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]

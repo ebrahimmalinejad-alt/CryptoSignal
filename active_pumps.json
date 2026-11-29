@@ -13,20 +13,6 @@
     "timestamp": 1795669965264,
     "isRiskFree": true
   },
-  "PEPEUSDT": {
-    "symbol": "PEPEUSDT",
-    "entryPrice": 0.00000351,
-    "openTime": "2026-11-29T16:37:12.215Z",
-    "timestamp": 1795970232215,
-    "isRiskFree": false
-  },
-  "NEARUSDT": {
-    "symbol": "NEARUSDT",
-    "entryPrice": 2.97,
-    "openTime": "2026-11-29T18:13:00.644Z",
-    "timestamp": 1795975980644,
-    "isRiskFree": false
-  },
   "BTCUSDT": {
     "symbol": "BTCUSDT",
     "entryPrice": 60470.41,
@@ -53,27 +39,6 @@
     "entryPrice": 0.95,
     "openTime": "2026-11-29T18:18:13.048Z",
     "timestamp": 1795976293048,
-    "isRiskFree": false
-  },
-  "DOGEUSDT": {
-    "symbol": "DOGEUSDT",
-    "entryPrice": 0.05825,
-    "openTime": "2026-11-29T18:18:15.132Z",
-    "timestamp": 1795976295132,
-    "isRiskFree": false
-  },
-  "SOLUSDT": {
-    "symbol": "SOLUSDT",
-    "entryPrice": 72.39,
-    "openTime": "2026-11-29T18:18:17.211Z",
-    "timestamp": 1795976297211,
-    "isRiskFree": false
-  },
-  "ZECUSDT": {
-    "symbol": "ZECUSDT",
-    "entryPrice": 746.29,
-    "openTime": "2026-11-29T20:24:11.213Z",
-    "timestamp": 1795983851213,
     "isRiskFree": false
   },
   "HYPEUSDT": {
