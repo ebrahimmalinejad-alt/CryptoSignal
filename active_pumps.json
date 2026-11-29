@@ -54,5 +54,12 @@
     "openTime": "2026-11-29T18:18:13.048Z",
     "timestamp": 1795976293048,
     "isRiskFree": false
+  },
+  "DOGEUSDT": {
+    "symbol": "DOGEUSDT",
+    "entryPrice": 0.05825,
+    "openTime": "2026-11-29T18:18:15.132Z",
+    "timestamp": 1795976295132,
+    "isRiskFree": false
   }
 }
