@@ -13,13 +13,6 @@
     "timestamp": 1795669965264,
     "isRiskFree": true
   },
-  "BTCUSDT": {
-    "symbol": "BTCUSDT",
-    "entryPrice": 60470.41,
-    "openTime": "2026-11-29T18:18:06.288Z",
-    "timestamp": 1795976286288,
-    "isRiskFree": false
-  },
   "ETHUSDT": {
     "symbol": "ETHUSDT",
     "entryPrice": 1669.33,
