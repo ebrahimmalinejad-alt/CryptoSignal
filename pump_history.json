@@ -6588,5 +6588,15 @@
     "openTime": "2026-11-29T18:18:06.288Z",
     "closeTime": "2026-11-30T17:49:08.168Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "type": "BUY",
+    "entryPrice": 0.95,
+    "exitPrice": 0.9262,
+    "pnlPercent": -2.51,
+    "openTime": "2026-11-29T18:18:13.048Z",
+    "closeTime": "2026-11-30T18:04:16.817Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
