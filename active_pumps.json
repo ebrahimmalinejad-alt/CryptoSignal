@@ -46,7 +46,7 @@
     "entryPrice": 0.00000349,
     "openTime": "2026-11-30T00:47:10.551Z",
     "timestamp": 1795999630551,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "HYPEUSDT": {
     "symbol": "HYPEUSDT",
