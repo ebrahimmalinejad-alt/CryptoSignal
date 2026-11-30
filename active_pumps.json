@@ -41,20 +41,6 @@
     "timestamp": 1795976293048,
     "isRiskFree": false
   },
-  "PEPEUSDT": {
-    "symbol": "PEPEUSDT",
-    "entryPrice": 0.00000349,
-    "openTime": "2026-11-30T00:47:10.551Z",
-    "timestamp": 1795999630551,
-    "isRiskFree": true
-  },
-  "HYPEUSDT": {
-    "symbol": "HYPEUSDT",
-    "entryPrice": 65,
-    "openTime": "2026-11-30T01:32:34.054Z",
-    "timestamp": 1796002354054,
-    "isRiskFree": true
-  },
   "DOGEUSDT": {
     "symbol": "DOGEUSDT",
     "entryPrice": 0.05766,
