@@ -53,6 +53,6 @@
     "entryPrice": 65,
     "openTime": "2026-11-30T01:32:34.054Z",
     "timestamp": 1796002354054,
-    "isRiskFree": false
+    "isRiskFree": true
   }
 }
