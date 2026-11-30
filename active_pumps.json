@@ -48,13 +48,6 @@
     "timestamp": 1796018002257,
     "isRiskFree": true
   },
-  "SOXLBUSDT": {
-    "symbol": "SOXLBUSDT",
-    "entryPrice": 40.34,
-    "openTime": "2026-11-30T20:00:21.121Z",
-    "timestamp": 1796068821121,
-    "isRiskFree": false
-  },
   "SPCXBUSDT": {
     "symbol": "SPCXBUSDT",
     "entryPrice": 137.46,
