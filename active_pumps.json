@@ -60,7 +60,7 @@
     "entryPrice": 40.58,
     "openTime": "2026-12-01T09:01:08.748Z",
     "timestamp": 1796115668748,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "XRPUSDT": {
     "symbol": "XRPUSDT",
