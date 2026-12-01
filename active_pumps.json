@@ -39,7 +39,7 @@
     "entryPrice": 137.46,
     "openTime": "2026-11-30T20:50:47.116Z",
     "timestamp": 1796071847116,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "SKHYBUSDT": {
     "symbol": "SKHYBUSDT",
