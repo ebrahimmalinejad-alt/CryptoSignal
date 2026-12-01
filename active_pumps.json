@@ -27,13 +27,6 @@
     "timestamp": 1796009610746,
     "isRiskFree": true
   },
-  "NEARUSDT": {
-    "symbol": "NEARUSDT",
-    "entryPrice": 2.996,
-    "openTime": "2026-11-30T03:48:39.009Z",
-    "timestamp": 1796010519009,
-    "isRiskFree": true
-  },
   "SOLUSDT": {
     "symbol": "SOLUSDT",
     "entryPrice": 71.81,
@@ -60,6 +53,6 @@
     "entryPrice": 1653.41,
     "openTime": "2026-11-30T22:11:32.709Z",
     "timestamp": 1796076692709,
-    "isRiskFree": false
+    "isRiskFree": true
   }
 }

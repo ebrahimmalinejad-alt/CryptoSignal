@@ -6638,5 +6638,15 @@
     "openTime": "2026-11-30T05:53:22.257Z",
     "closeTime": "2026-11-30T22:11:30.304Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "NEARUSDT",
+    "type": "BUY",
+    "entryPrice": 2.996,
+    "exitPrice": 3.276,
+    "pnlPercent": 9.35,
+    "openTime": "2026-11-30T03:48:39.009Z",
+    "closeTime": "2026-12-01T08:00:24.666Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
