@@ -6648,5 +6648,15 @@
     "openTime": "2026-11-30T03:48:39.009Z",
     "closeTime": "2026-12-01T08:00:24.666Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "SOXLBUSDT",
+    "type": "BUY",
+    "entryPrice": 40.58,
+    "exitPrice": 42.77,
+    "pnlPercent": 5.4,
+    "openTime": "2026-12-01T09:01:08.748Z",
+    "closeTime": "2026-12-01T11:02:20.123Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
