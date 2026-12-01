@@ -68,5 +68,12 @@
     "openTime": "2026-12-01T11:07:25.634Z",
     "timestamp": 1796123245634,
     "isRiskFree": false
+  },
+  "WBTCUSDT": {
+    "symbol": "WBTCUSDT",
+    "entryPrice": 61289.36,
+    "openTime": "2026-12-01T12:23:09.551Z",
+    "timestamp": 1796127789551,
+    "isRiskFree": false
   }
 }
