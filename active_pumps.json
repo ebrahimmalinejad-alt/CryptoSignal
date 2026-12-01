@@ -61,5 +61,12 @@
     "openTime": "2026-12-01T09:01:08.748Z",
     "timestamp": 1796115668748,
     "isRiskFree": false
+  },
+  "XRPUSDT": {
+    "symbol": "XRPUSDT",
+    "entryPrice": 0.9606,
+    "openTime": "2026-12-01T09:06:13.472Z",
+    "timestamp": 1796115973472,
+    "isRiskFree": false
   }
 }
