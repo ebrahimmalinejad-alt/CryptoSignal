@@ -68,5 +68,12 @@
     "openTime": "2026-12-02T10:24:40.507Z",
     "timestamp": 1796207080507,
     "isRiskFree": false
+  },
+  "TRXUSDT": {
+    "symbol": "TRXUSDT",
+    "entryPrice": 0.2939,
+    "openTime": "2026-12-02T10:49:53.341Z",
+    "timestamp": 1796208593341,
+    "isRiskFree": false
   }
 }
