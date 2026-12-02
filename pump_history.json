@@ -6688,5 +6688,25 @@
     "openTime": "2026-12-01T12:23:09.551Z",
     "closeTime": "2026-12-02T09:39:17.184Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "type": "BUY",
+    "entryPrice": 0.9606,
+    "exitPrice": 0.9364,
+    "pnlPercent": -2.52,
+    "openTime": "2026-12-01T09:06:13.472Z",
+    "closeTime": "2026-12-02T14:11:19.279Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "type": "BUY",
+    "entryPrice": 60985.66,
+    "exitPrice": 59410.79,
+    "pnlPercent": -2.58,
+    "openTime": "2026-12-01T13:18:40.452Z",
+    "closeTime": "2026-12-02T14:11:19.279Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]

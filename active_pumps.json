@@ -48,20 +48,6 @@
     "timestamp": 1796076692709,
     "isRiskFree": true
   },
-  "XRPUSDT": {
-    "symbol": "XRPUSDT",
-    "entryPrice": 0.9606,
-    "openTime": "2026-12-01T09:06:13.472Z",
-    "timestamp": 1796115973472,
-    "isRiskFree": false
-  },
-  "BTCUSDT": {
-    "symbol": "BTCUSDT",
-    "entryPrice": 60985.66,
-    "openTime": "2026-12-01T13:18:40.452Z",
-    "timestamp": 1796131120452,
-    "isRiskFree": false
-  },
   "TRUMPUSDT": {
     "symbol": "TRUMPUSDT",
     "entryPrice": 0.796,
