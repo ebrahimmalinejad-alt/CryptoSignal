@@ -61,5 +61,12 @@
     "openTime": "2026-12-02T10:49:53.341Z",
     "timestamp": 1796208593341,
     "isRiskFree": false
+  },
+  "SOXLBUSDT": {
+    "symbol": "SOXLBUSDT",
+    "entryPrice": 43.36,
+    "openTime": "2026-12-02T14:31:30.933Z",
+    "timestamp": 1796221890933,
+    "isRiskFree": false
   }
 }
