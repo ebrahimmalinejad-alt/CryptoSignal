@@ -18,7 +18,7 @@
     "entryPrice": 742.56,
     "openTime": "2026-12-03T14:32:27.503Z",
     "timestamp": 1796308347503,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "SPCXBUSDT": {
     "symbol": "SPCXBUSDT",
