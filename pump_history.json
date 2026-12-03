@@ -6778,5 +6778,15 @@
     "openTime": "2026-12-02T10:49:53.341Z",
     "closeTime": "2026-12-03T14:02:06.886Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "TRUMPUSDT",
+    "type": "BUY",
+    "entryPrice": 0.796,
+    "exitPrice": 0.847,
+    "pnlPercent": 6.41,
+    "openTime": "2026-12-02T10:24:40.507Z",
+    "closeTime": "2026-12-03T14:12:15.487Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
