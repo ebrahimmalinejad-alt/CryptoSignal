@@ -26,5 +26,12 @@
     "openTime": "2026-12-03T14:32:29.932Z",
     "timestamp": 1796308349932,
     "isRiskFree": false
+  },
+  "TRUMPUSDT": {
+    "symbol": "TRUMPUSDT",
+    "entryPrice": 0.818,
+    "openTime": "2026-12-03T18:14:04.895Z",
+    "timestamp": 1796321644895,
+    "isRiskFree": false
   }
 }
