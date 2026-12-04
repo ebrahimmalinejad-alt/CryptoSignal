@@ -82,5 +82,12 @@
     "openTime": "2026-12-04T12:08:22.817Z",
     "timestamp": 1796386102817,
     "isRiskFree": false
+  },
+  "ADAUSDT": {
+    "symbol": "ADAUSDT",
+    "entryPrice": 0.1401,
+    "openTime": "2026-12-04T12:23:35.258Z",
+    "timestamp": 1796387015258,
+    "isRiskFree": false
   }
 }
