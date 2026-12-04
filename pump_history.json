@@ -7008,5 +7008,15 @@
     "openTime": "2026-12-04T10:22:14.275Z",
     "closeTime": "2026-12-04T20:05:13.461Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "type": "BUY",
+    "entryPrice": 1571.91,
+    "exitPrice": 1521.59,
+    "pnlPercent": -3.2,
+    "openTime": "2026-12-04T10:22:08.879Z",
+    "closeTime": "2026-12-04T20:25:23.978Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]

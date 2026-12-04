@@ -13,13 +13,6 @@
     "timestamp": 1795669965264,
     "isRiskFree": true
   },
-  "ETHUSDT": {
-    "symbol": "ETHUSDT",
-    "entryPrice": 1571.91,
-    "openTime": "2026-12-04T10:22:08.879Z",
-    "timestamp": 1796379728879,
-    "isRiskFree": false
-  },
   "SOXSBUSDT": {
     "symbol": "SOXSBUSDT",
     "entryPrice": 45.52,
