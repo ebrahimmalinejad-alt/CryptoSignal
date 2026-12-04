@@ -138,5 +138,12 @@
     "openTime": "2026-12-04T13:34:28.304Z",
     "timestamp": 1796391268304,
     "isRiskFree": false
+  },
+  "NEARUSDT": {
+    "symbol": "NEARUSDT",
+    "entryPrice": 3.352,
+    "openTime": "2026-12-04T13:34:29.778Z",
+    "timestamp": 1796391269778,
+    "isRiskFree": false
   }
 }
