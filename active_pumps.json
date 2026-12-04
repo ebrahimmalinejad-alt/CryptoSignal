@@ -13,20 +13,6 @@
     "timestamp": 1795669965264,
     "isRiskFree": true
   },
-  "MUBUSDT": {
-    "symbol": "MUBUSDT",
-    "entryPrice": 742.56,
-    "openTime": "2026-12-03T14:32:27.503Z",
-    "timestamp": 1796308347503,
-    "isRiskFree": true
-  },
-  "SPCXBUSDT": {
-    "symbol": "SPCXBUSDT",
-    "entryPrice": 139.37,
-    "openTime": "2026-12-03T14:32:29.932Z",
-    "timestamp": 1796308349932,
-    "isRiskFree": false
-  },
   "TRUMPUSDT": {
     "symbol": "TRUMPUSDT",
     "entryPrice": 0.818,

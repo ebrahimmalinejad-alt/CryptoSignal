@@ -6788,5 +6788,25 @@
     "openTime": "2026-12-02T10:24:40.507Z",
     "closeTime": "2026-12-03T14:12:15.487Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "MUBUSDT",
+    "type": "BUY",
+    "entryPrice": 742.56,
+    "exitPrice": 725.74,
+    "pnlPercent": -2.27,
+    "openTime": "2026-12-03T14:32:27.503Z",
+    "closeTime": "2026-12-04T09:21:29.677Z",
+    "reason": "Breakeven Stop"
+  },
+  {
+    "symbol": "SPCXBUSDT",
+    "type": "BUY",
+    "entryPrice": 139.37,
+    "exitPrice": 135.03,
+    "pnlPercent": -3.11,
+    "openTime": "2026-12-03T14:32:29.932Z",
+    "closeTime": "2026-12-04T09:21:29.677Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
