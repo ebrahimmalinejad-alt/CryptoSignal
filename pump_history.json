@@ -6998,5 +6998,15 @@
     "openTime": "2026-12-04T13:34:31.336Z",
     "closeTime": "2026-12-04T20:00:09.722Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "type": "BUY",
+    "entryPrice": 6.098,
+    "exitPrice": 5.9,
+    "pnlPercent": -3.25,
+    "openTime": "2026-12-04T10:22:14.275Z",
+    "closeTime": "2026-12-04T20:05:13.461Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
