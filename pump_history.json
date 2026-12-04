@@ -6918,5 +6918,85 @@
     "openTime": "2026-12-04T12:23:38.550Z",
     "closeTime": "2026-12-04T15:15:32.606Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "LINKUSDT",
+    "type": "BUY",
+    "entryPrice": 8.52,
+    "exitPrice": 8.243,
+    "pnlPercent": -3.25,
+    "openTime": "2026-12-04T10:22:10.796Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "type": "BUY",
+    "entryPrice": 0.0556,
+    "exitPrice": 0.05412,
+    "pnlPercent": -2.66,
+    "openTime": "2026-12-04T10:22:12.377Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "SUIUSDT",
+    "type": "BUY",
+    "entryPrice": 0.6366,
+    "exitPrice": 0.6095,
+    "pnlPercent": -4.26,
+    "openTime": "2026-12-04T10:22:15.875Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "ADAUSDT",
+    "type": "BUY",
+    "entryPrice": 0.1401,
+    "exitPrice": 0.135,
+    "pnlPercent": -3.64,
+    "openTime": "2026-12-04T12:23:35.258Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "PEPEUSDT",
+    "type": "BUY",
+    "entryPrice": 0.00000326,
+    "exitPrice": 0.00000315,
+    "pnlPercent": -3.37,
+    "openTime": "2026-12-04T12:23:37.023Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "ENAUSDT",
+    "type": "BUY",
+    "entryPrice": 0.0982,
+    "exitPrice": 0.0956,
+    "pnlPercent": -2.65,
+    "openTime": "2026-12-04T12:23:40.134Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "LTCUSDT",
+    "type": "BUY",
+    "entryPrice": 39.56,
+    "exitPrice": 38.07,
+    "pnlPercent": -3.77,
+    "openTime": "2026-12-04T13:34:28.304Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "INJUSDT",
+    "type": "BUY",
+    "entryPrice": 6.332,
+    "exitPrice": 6.07,
+    "pnlPercent": -4.14,
+    "openTime": "2026-12-04T13:34:31.336Z",
+    "closeTime": "2026-12-04T20:00:09.722Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]

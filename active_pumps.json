@@ -20,67 +20,11 @@
     "timestamp": 1796379728879,
     "isRiskFree": false
   },
-  "LINKUSDT": {
-    "symbol": "LINKUSDT",
-    "entryPrice": 8.52,
-    "openTime": "2026-12-04T10:22:10.796Z",
-    "timestamp": 1796379730796,
-    "isRiskFree": false
-  },
-  "DOGEUSDT": {
-    "symbol": "DOGEUSDT",
-    "entryPrice": 0.0556,
-    "openTime": "2026-12-04T10:22:12.377Z",
-    "timestamp": 1796379732377,
-    "isRiskFree": false
-  },
   "AVAXUSDT": {
     "symbol": "AVAXUSDT",
     "entryPrice": 6.098,
     "openTime": "2026-12-04T10:22:14.275Z",
     "timestamp": 1796379734275,
-    "isRiskFree": false
-  },
-  "SUIUSDT": {
-    "symbol": "SUIUSDT",
-    "entryPrice": 0.6366,
-    "openTime": "2026-12-04T10:22:15.875Z",
-    "timestamp": 1796379735875,
-    "isRiskFree": false
-  },
-  "ADAUSDT": {
-    "symbol": "ADAUSDT",
-    "entryPrice": 0.1401,
-    "openTime": "2026-12-04T12:23:35.258Z",
-    "timestamp": 1796387015258,
-    "isRiskFree": false
-  },
-  "PEPEUSDT": {
-    "symbol": "PEPEUSDT",
-    "entryPrice": 0.00000326,
-    "openTime": "2026-12-04T12:23:37.023Z",
-    "timestamp": 1796387017023,
-    "isRiskFree": false
-  },
-  "ENAUSDT": {
-    "symbol": "ENAUSDT",
-    "entryPrice": 0.0982,
-    "openTime": "2026-12-04T12:23:40.134Z",
-    "timestamp": 1796387020134,
-    "isRiskFree": false
-  },
-  "LTCUSDT": {
-    "symbol": "LTCUSDT",
-    "entryPrice": 39.56,
-    "openTime": "2026-12-04T13:34:28.304Z",
-    "timestamp": 1796391268304,
-    "isRiskFree": false
-  },
-  "INJUSDT": {
-    "symbol": "INJUSDT",
-    "entryPrice": 6.332,
-    "openTime": "2026-12-04T13:34:31.336Z",
-    "timestamp": 1796391271336,
     "isRiskFree": false
   },
   "SOXSBUSDT": {
