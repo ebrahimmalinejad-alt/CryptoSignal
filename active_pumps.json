@@ -110,5 +110,12 @@
     "openTime": "2026-12-04T12:23:40.134Z",
     "timestamp": 1796387020134,
     "isRiskFree": false
+  },
+  "MSTRBUSDT": {
+    "symbol": "MSTRBUSDT",
+    "entryPrice": 71.5,
+    "openTime": "2026-12-04T12:23:42.028Z",
+    "timestamp": 1796387022028,
+    "isRiskFree": false
   }
 }
