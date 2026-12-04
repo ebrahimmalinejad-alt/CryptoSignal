@@ -25,7 +25,7 @@
     "entryPrice": 118.49,
     "openTime": "2026-12-04T10:06:59.394Z",
     "timestamp": 1796378819394,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "ETHUSDT": {
     "symbol": "ETHUSDT",
