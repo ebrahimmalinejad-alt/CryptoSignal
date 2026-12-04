@@ -20,13 +20,6 @@
     "timestamp": 1796321644895,
     "isRiskFree": false
   },
-  "ANTBUSDT": {
-    "symbol": "ANTBUSDT",
-    "entryPrice": 118.49,
-    "openTime": "2026-12-04T10:06:59.394Z",
-    "timestamp": 1796378819394,
-    "isRiskFree": true
-  },
   "ETHUSDT": {
     "symbol": "ETHUSDT",
     "entryPrice": 1571.91,
