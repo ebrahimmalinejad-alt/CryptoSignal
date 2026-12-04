@@ -89,5 +89,12 @@
     "openTime": "2026-12-04T12:23:35.258Z",
     "timestamp": 1796387015258,
     "isRiskFree": false
+  },
+  "PEPEUSDT": {
+    "symbol": "PEPEUSDT",
+    "entryPrice": 0.00000326,
+    "openTime": "2026-12-04T12:23:37.023Z",
+    "timestamp": 1796387017023,
+    "isRiskFree": false
   }
 }
