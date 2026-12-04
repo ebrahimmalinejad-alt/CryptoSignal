@@ -7018,5 +7018,15 @@
     "openTime": "2026-12-04T10:22:08.879Z",
     "closeTime": "2026-12-04T20:25:23.978Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "XAUTUSDT",
+    "type": "BUY",
+    "entryPrice": 3590.78,
+    "exitPrice": 3771.08,
+    "pnlPercent": 5.02,
+    "openTime": "2026-11-26T05:12:45.264Z",
+    "closeTime": "2026-12-04T21:51:01.593Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
