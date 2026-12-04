@@ -54,5 +54,12 @@
     "openTime": "2026-12-04T10:22:14.275Z",
     "timestamp": 1796379734275,
     "isRiskFree": false
+  },
+  "SUIUSDT": {
+    "symbol": "SUIUSDT",
+    "entryPrice": 0.6366,
+    "openTime": "2026-12-04T10:22:15.875Z",
+    "timestamp": 1796379735875,
+    "isRiskFree": false
   }
 }
