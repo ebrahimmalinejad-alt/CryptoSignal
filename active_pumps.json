@@ -118,13 +118,6 @@
     "timestamp": 1796387022028,
     "isRiskFree": false
   },
-  "SOXLBUSDT": {
-    "symbol": "SOXLBUSDT",
-    "entryPrice": 40.9,
-    "openTime": "2026-12-04T12:59:06.259Z",
-    "timestamp": 1796389146259,
-    "isRiskFree": true
-  },
   "BTCUSDT": {
     "symbol": "BTCUSDT",
     "entryPrice": 52492.97,
