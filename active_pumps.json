@@ -48,13 +48,6 @@
     "timestamp": 1796379735875,
     "isRiskFree": false
   },
-  "SOLUSDT": {
-    "symbol": "SOLUSDT",
-    "entryPrice": 66.57,
-    "openTime": "2026-12-04T11:58:14.266Z",
-    "timestamp": 1796385494266,
-    "isRiskFree": false
-  },
   "ADAUSDT": {
     "symbol": "ADAUSDT",
     "entryPrice": 0.1401,
@@ -83,13 +76,6 @@
     "timestamp": 1796387020134,
     "isRiskFree": false
   },
-  "BTCUSDT": {
-    "symbol": "BTCUSDT",
-    "entryPrice": 52492.97,
-    "openTime": "2026-12-04T13:34:26.717Z",
-    "timestamp": 1796391266717,
-    "isRiskFree": false
-  },
   "LTCUSDT": {
     "symbol": "LTCUSDT",
     "entryPrice": 39.56,
@@ -109,13 +95,6 @@
     "entryPrice": 6.332,
     "openTime": "2026-12-04T13:34:31.336Z",
     "timestamp": 1796391271336,
-    "isRiskFree": false
-  },
-  "WBTCUSDT": {
-    "symbol": "WBTCUSDT",
-    "entryPrice": 52598.01,
-    "openTime": "2026-12-04T13:34:32.894Z",
-    "timestamp": 1796391272894,
     "isRiskFree": false
   },
   "SOXSBUSDT": {

@@ -6868,5 +6868,35 @@
     "openTime": "2026-12-04T10:22:17.599Z",
     "closeTime": "2026-12-04T14:45:14.731Z",
     "reason": "Breakeven Stop"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "type": "BUY",
+    "entryPrice": 66.57,
+    "exitPrice": 64.64,
+    "pnlPercent": -2.9,
+    "openTime": "2026-12-04T11:58:14.266Z",
+    "closeTime": "2026-12-04T14:50:18.447Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "type": "BUY",
+    "entryPrice": 52492.97,
+    "exitPrice": 51161.08,
+    "pnlPercent": -2.54,
+    "openTime": "2026-12-04T13:34:26.717Z",
+    "closeTime": "2026-12-04T14:50:18.447Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "WBTCUSDT",
+    "type": "BUY",
+    "entryPrice": 52598.01,
+    "exitPrice": 51229.34,
+    "pnlPercent": -2.6,
+    "openTime": "2026-12-04T13:34:32.894Z",
+    "closeTime": "2026-12-04T14:50:18.447Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
