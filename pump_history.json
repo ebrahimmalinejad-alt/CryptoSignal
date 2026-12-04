@@ -7038,5 +7038,15 @@
     "openTime": "2026-11-26T05:02:37.567Z",
     "closeTime": "2026-12-04T21:56:05.218Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "SOXSBUSDT",
+    "type": "BUY",
+    "entryPrice": 45.52,
+    "exitPrice": 47.86,
+    "pnlPercent": 5.14,
+    "openTime": "2026-12-04T13:59:48.604Z",
+    "closeTime": "2026-12-04T22:46:30.541Z",
+    "reason": "Take Profit (+5%)"
   }
 ]

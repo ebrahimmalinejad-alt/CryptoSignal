@@ -1,11 +1,4 @@
 {
-  "SOXSBUSDT": {
-    "symbol": "SOXSBUSDT",
-    "entryPrice": 45.52,
-    "openTime": "2026-12-04T13:59:48.604Z",
-    "timestamp": 1796392788604,
-    "isRiskFree": true
-  },
   "XAUTUSDT": {
     "symbol": "XAUTUSDT",
     "entryPrice": 3780.97,
