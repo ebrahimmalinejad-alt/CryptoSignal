@@ -145,5 +145,12 @@
     "openTime": "2026-12-04T13:34:29.778Z",
     "timestamp": 1796391269778,
     "isRiskFree": false
+  },
+  "INJUSDT": {
+    "symbol": "INJUSDT",
+    "entryPrice": 6.332,
+    "openTime": "2026-12-04T13:34:31.336Z",
+    "timestamp": 1796391271336,
+    "isRiskFree": false
   }
 }
