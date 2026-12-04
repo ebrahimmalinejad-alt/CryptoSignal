@@ -124,5 +124,12 @@
     "openTime": "2026-12-04T12:59:06.259Z",
     "timestamp": 1796389146259,
     "isRiskFree": true
+  },
+  "BTCUSDT": {
+    "symbol": "BTCUSDT",
+    "entryPrice": 52492.97,
+    "openTime": "2026-12-04T13:34:26.717Z",
+    "timestamp": 1796391266717,
+    "isRiskFree": false
   }
 }
