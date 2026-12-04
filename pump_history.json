@@ -6848,5 +6848,25 @@
     "openTime": "2026-12-04T12:23:42.028Z",
     "closeTime": "2026-12-04T14:35:08.431Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "TRUMPUSDT",
+    "type": "BUY",
+    "entryPrice": 0.818,
+    "exitPrice": 0.792,
+    "pnlPercent": -3.18,
+    "openTime": "2026-12-03T18:14:04.895Z",
+    "closeTime": "2026-12-04T14:45:14.731Z",
+    "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "HYPEUSDT",
+    "type": "BUY",
+    "entryPrice": 62.47,
+    "exitPrice": 62.46,
+    "pnlPercent": -0.02,
+    "openTime": "2026-12-04T10:22:17.599Z",
+    "closeTime": "2026-12-04T14:45:14.731Z",
+    "reason": "Breakeven Stop"
   }
 ]

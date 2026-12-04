@@ -13,13 +13,6 @@
     "timestamp": 1795669965264,
     "isRiskFree": true
   },
-  "TRUMPUSDT": {
-    "symbol": "TRUMPUSDT",
-    "entryPrice": 0.818,
-    "openTime": "2026-12-03T18:14:04.895Z",
-    "timestamp": 1796321644895,
-    "isRiskFree": false
-  },
   "ETHUSDT": {
     "symbol": "ETHUSDT",
     "entryPrice": 1571.91,
@@ -54,13 +47,6 @@
     "openTime": "2026-12-04T10:22:15.875Z",
     "timestamp": 1796379735875,
     "isRiskFree": false
-  },
-  "HYPEUSDT": {
-    "symbol": "HYPEUSDT",
-    "entryPrice": 62.47,
-    "openTime": "2026-12-04T10:22:17.599Z",
-    "timestamp": 1796379737599,
-    "isRiskFree": true
   },
   "SOLUSDT": {
     "symbol": "SOLUSDT",
