@@ -69,13 +69,6 @@
     "timestamp": 1796385494266,
     "isRiskFree": false
   },
-  "CRCLBUSDT": {
-    "symbol": "CRCLBUSDT",
-    "entryPrice": 45.05,
-    "openTime": "2026-12-04T12:08:22.817Z",
-    "timestamp": 1796386102817,
-    "isRiskFree": true
-  },
   "ADAUSDT": {
     "symbol": "ADAUSDT",
     "entryPrice": 0.1401,

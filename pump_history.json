@@ -6828,5 +6828,15 @@
     "openTime": "2026-12-04T10:06:59.394Z",
     "closeTime": "2026-12-04T14:25:00.126Z",
     "reason": "Breakeven Stop"
+  },
+  {
+    "symbol": "CRCLBUSDT",
+    "type": "BUY",
+    "entryPrice": 45.05,
+    "exitPrice": 44.89,
+    "pnlPercent": -0.36,
+    "openTime": "2026-12-04T12:08:22.817Z",
+    "closeTime": "2026-12-04T14:30:04.567Z",
+    "reason": "Breakeven Stop"
   }
 ]
