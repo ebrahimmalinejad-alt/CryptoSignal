@@ -6908,5 +6908,15 @@
     "openTime": "2026-12-04T13:34:29.778Z",
     "closeTime": "2026-12-04T15:05:26.568Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "WLDUSDT",
+    "type": "BUY",
+    "entryPrice": 0.2295,
+    "exitPrice": 0.2236,
+    "pnlPercent": -2.57,
+    "openTime": "2026-12-04T12:23:38.550Z",
+    "closeTime": "2026-12-04T15:15:32.606Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
