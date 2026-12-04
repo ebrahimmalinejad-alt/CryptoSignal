@@ -67,7 +67,7 @@
     "entryPrice": 62.47,
     "openTime": "2026-12-04T10:22:17.599Z",
     "timestamp": 1796379737599,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "SOLUSDT": {
     "symbol": "SOLUSDT",
