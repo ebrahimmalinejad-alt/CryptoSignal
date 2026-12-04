@@ -6838,5 +6838,15 @@
     "openTime": "2026-12-04T12:08:22.817Z",
     "closeTime": "2026-12-04T14:30:04.567Z",
     "reason": "Breakeven Stop"
+  },
+  {
+    "symbol": "MSTRBUSDT",
+    "type": "BUY",
+    "entryPrice": 71.5,
+    "exitPrice": 69.05,
+    "pnlPercent": -3.43,
+    "openTime": "2026-12-04T12:23:42.028Z",
+    "closeTime": "2026-12-04T14:35:08.431Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
