@@ -7028,5 +7028,15 @@
     "openTime": "2026-11-26T05:12:45.264Z",
     "closeTime": "2026-12-04T21:51:01.593Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "PAXGUSDT",
+    "type": "BUY",
+    "entryPrice": 3592.14,
+    "exitPrice": 3775.55,
+    "pnlPercent": 5.11,
+    "openTime": "2026-11-26T05:02:37.567Z",
+    "closeTime": "2026-12-04T21:56:05.218Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
