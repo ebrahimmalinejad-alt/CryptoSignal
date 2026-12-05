@@ -13,13 +13,6 @@
     "timestamp": 1796433153439,
     "isRiskFree": false
   },
-  "SOXSBUSDT": {
-    "symbol": "SOXSBUSDT",
-    "entryPrice": 46.6,
-    "openTime": "2026-12-05T06:19:12.871Z",
-    "timestamp": 1796451552871,
-    "isRiskFree": true
-  },
   "MUBUSDT": {
     "symbol": "MUBUSDT",
     "entryPrice": 730.49,
