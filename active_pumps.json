@@ -12,5 +12,12 @@
     "openTime": "2026-12-05T01:12:33.439Z",
     "timestamp": 1796433153439,
     "isRiskFree": false
+  },
+  "SOXSBUSDT": {
+    "symbol": "SOXSBUSDT",
+    "entryPrice": 46.6,
+    "openTime": "2026-12-05T06:19:12.871Z",
+    "timestamp": 1796451552871,
+    "isRiskFree": false
   }
 }
