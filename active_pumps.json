@@ -26,5 +26,12 @@
     "openTime": "2026-12-05T06:24:16.660Z",
     "timestamp": 1796451856660,
     "isRiskFree": false
+  },
+  "PAXGUSDT": {
+    "symbol": "PAXGUSDT",
+    "entryPrice": 3760.13,
+    "openTime": "2026-12-05T06:49:29.579Z",
+    "timestamp": 1796453369579,
+    "isRiskFree": false
   }
 }
