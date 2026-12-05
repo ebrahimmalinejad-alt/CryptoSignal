@@ -19,5 +19,12 @@
     "openTime": "2026-12-05T06:19:12.871Z",
     "timestamp": 1796451552871,
     "isRiskFree": false
+  },
+  "MUBUSDT": {
+    "symbol": "MUBUSDT",
+    "entryPrice": 730.49,
+    "openTime": "2026-12-05T06:24:16.660Z",
+    "timestamp": 1796451856660,
+    "isRiskFree": false
   }
 }
