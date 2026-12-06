@@ -40,5 +40,12 @@
     "openTime": "2026-12-06T00:59:59.286Z",
     "timestamp": 1796518799286,
     "isRiskFree": false
+  },
+  "PUMPUSDT": {
+    "symbol": "PUMPUSDT",
+    "entryPrice": 0.002225,
+    "openTime": "2026-12-06T02:36:01.970Z",
+    "timestamp": 1796524561970,
+    "isRiskFree": false
   }
 }
