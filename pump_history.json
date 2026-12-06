@@ -7128,5 +7128,25 @@
     "openTime": "2026-12-06T04:44:36.317Z",
     "closeTime": "2026-12-06T15:09:29.949Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "ADAUSDT",
+    "type": "BUY",
+    "entryPrice": 0.1228,
+    "exitPrice": 0.1291,
+    "pnlPercent": 5.13,
+    "openTime": "2026-12-06T00:04:23.169Z",
+    "closeTime": "2026-12-06T15:24:38.411Z",
+    "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "PUMPUSDT",
+    "type": "BUY",
+    "entryPrice": 0.002225,
+    "exitPrice": 0.00234,
+    "pnlPercent": 5.17,
+    "openTime": "2026-12-06T02:36:01.970Z",
+    "closeTime": "2026-12-06T15:24:38.411Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
