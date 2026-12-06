@@ -7118,5 +7118,15 @@
     "openTime": "2026-12-06T04:44:39.783Z",
     "closeTime": "2026-12-06T14:49:16.638Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "SUIUSDT",
+    "type": "BUY",
+    "entryPrice": 0.5654,
+    "exitPrice": 0.5942,
+    "pnlPercent": 5.09,
+    "openTime": "2026-12-06T04:44:36.317Z",
+    "closeTime": "2026-12-06T15:09:29.949Z",
+    "reason": "Take Profit (+5%)"
   }
 ]

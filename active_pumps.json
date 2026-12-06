@@ -34,13 +34,6 @@
     "timestamp": 1796524561970,
     "isRiskFree": true
   },
-  "SUIUSDT": {
-    "symbol": "SUIUSDT",
-    "entryPrice": 0.5654,
-    "openTime": "2026-12-06T04:44:36.317Z",
-    "timestamp": 1796532276317,
-    "isRiskFree": true
-  },
   "CRCLBUSDT": {
     "symbol": "CRCLBUSDT",
     "entryPrice": 43.88,
