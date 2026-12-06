@@ -61,5 +61,12 @@
     "openTime": "2026-12-06T04:44:38.168Z",
     "timestamp": 1796532278168,
     "isRiskFree": false
+  },
+  "ENAUSDT": {
+    "symbol": "ENAUSDT",
+    "entryPrice": 0.0883,
+    "openTime": "2026-12-06T04:44:39.783Z",
+    "timestamp": 1796532279783,
+    "isRiskFree": false
   }
 }
