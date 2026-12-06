@@ -7058,5 +7058,15 @@
     "openTime": "2026-12-05T06:19:12.871Z",
     "closeTime": "2026-12-05T17:46:30.133Z",
     "reason": "Breakeven Stop"
+  },
+  {
+    "symbol": "ANTBUSDT",
+    "type": "BUY",
+    "entryPrice": 126.48,
+    "exitPrice": 125.75,
+    "pnlPercent": -0.58,
+    "openTime": "2026-12-05T01:12:33.439Z",
+    "closeTime": "2026-12-06T01:55:33.599Z",
+    "reason": "Breakeven Stop"
   }
 ]

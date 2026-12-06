@@ -6,13 +6,6 @@
     "timestamp": 1796421669782,
     "isRiskFree": false
   },
-  "ANTBUSDT": {
-    "symbol": "ANTBUSDT",
-    "entryPrice": 126.48,
-    "openTime": "2026-12-05T01:12:33.439Z",
-    "timestamp": 1796433153439,
-    "isRiskFree": true
-  },
   "MUBUSDT": {
     "symbol": "MUBUSDT",
     "entryPrice": 730.49,
