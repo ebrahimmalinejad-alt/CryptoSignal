@@ -27,13 +27,6 @@
     "timestamp": 1796515463169,
     "isRiskFree": false
   },
-  "AAVEUSDT": {
-    "symbol": "AAVEUSDT",
-    "entryPrice": 77.27,
-    "openTime": "2026-12-06T00:54:53.588Z",
-    "timestamp": 1796518493588,
-    "isRiskFree": true
-  },
   "TAOUSDT": {
     "symbol": "TAOUSDT",
     "entryPrice": 145.1,

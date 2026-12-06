@@ -7078,5 +7078,15 @@
     "openTime": "2026-12-06T04:44:41.347Z",
     "closeTime": "2026-12-06T05:55:11.026Z",
     "reason": "Stop Loss (-2.5%)"
+  },
+  {
+    "symbol": "AAVEUSDT",
+    "type": "BUY",
+    "entryPrice": 77.27,
+    "exitPrice": 81.36,
+    "pnlPercent": 5.29,
+    "openTime": "2026-12-06T00:54:53.588Z",
+    "closeTime": "2026-12-06T10:37:17.036Z",
+    "reason": "Take Profit (+5%)"
   }
 ]
