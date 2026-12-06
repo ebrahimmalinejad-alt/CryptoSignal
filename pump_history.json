@@ -7088,5 +7088,35 @@
     "openTime": "2026-12-06T00:54:53.588Z",
     "closeTime": "2026-12-06T10:37:17.036Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "TAOUSDT",
+    "type": "BUY",
+    "entryPrice": 145.1,
+    "exitPrice": 153.8,
+    "pnlPercent": 6,
+    "openTime": "2026-12-06T00:59:59.286Z",
+    "closeTime": "2026-12-06T14:49:16.638Z",
+    "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "WLDUSDT",
+    "type": "BUY",
+    "entryPrice": 0.1928,
+    "exitPrice": 0.2053,
+    "pnlPercent": 6.48,
+    "openTime": "2026-12-06T04:44:38.168Z",
+    "closeTime": "2026-12-06T14:49:16.638Z",
+    "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "ENAUSDT",
+    "type": "BUY",
+    "entryPrice": 0.0883,
+    "exitPrice": 0.093,
+    "pnlPercent": 5.32,
+    "openTime": "2026-12-06T04:44:39.783Z",
+    "closeTime": "2026-12-06T14:49:16.638Z",
+    "reason": "Take Profit (+5%)"
   }
 ]

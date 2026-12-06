@@ -11,7 +11,7 @@
     "entryPrice": 730.49,
     "openTime": "2026-12-05T06:24:16.660Z",
     "timestamp": 1796451856660,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "PAXGUSDT": {
     "symbol": "PAXGUSDT",
@@ -25,13 +25,6 @@
     "entryPrice": 0.1228,
     "openTime": "2026-12-06T00:04:23.169Z",
     "timestamp": 1796515463169,
-    "isRiskFree": false
-  },
-  "TAOUSDT": {
-    "symbol": "TAOUSDT",
-    "entryPrice": 145.1,
-    "openTime": "2026-12-06T00:59:59.286Z",
-    "timestamp": 1796518799286,
     "isRiskFree": true
   },
   "PUMPUSDT": {
@@ -39,27 +32,13 @@
     "entryPrice": 0.002225,
     "openTime": "2026-12-06T02:36:01.970Z",
     "timestamp": 1796524561970,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "SUIUSDT": {
     "symbol": "SUIUSDT",
     "entryPrice": 0.5654,
     "openTime": "2026-12-06T04:44:36.317Z",
     "timestamp": 1796532276317,
-    "isRiskFree": false
-  },
-  "WLDUSDT": {
-    "symbol": "WLDUSDT",
-    "entryPrice": 0.1928,
-    "openTime": "2026-12-06T04:44:38.168Z",
-    "timestamp": 1796532278168,
-    "isRiskFree": true
-  },
-  "ENAUSDT": {
-    "symbol": "ENAUSDT",
-    "entryPrice": 0.0883,
-    "openTime": "2026-12-06T04:44:39.783Z",
-    "timestamp": 1796532279783,
     "isRiskFree": true
   },
   "CRCLBUSDT": {
@@ -67,6 +46,6 @@
     "entryPrice": 43.88,
     "openTime": "2026-12-06T09:51:54.254Z",
     "timestamp": 1796550714254,
-    "isRiskFree": false
+    "isRiskFree": true
   }
 }
