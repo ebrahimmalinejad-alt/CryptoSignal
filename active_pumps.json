@@ -32,7 +32,7 @@
     "entryPrice": 77.27,
     "openTime": "2026-12-06T00:54:53.588Z",
     "timestamp": 1796518493588,
-    "isRiskFree": false
+    "isRiskFree": true
   },
   "TAOUSDT": {
     "symbol": "TAOUSDT",
