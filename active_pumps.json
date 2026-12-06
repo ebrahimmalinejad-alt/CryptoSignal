@@ -68,12 +68,5 @@
     "openTime": "2026-12-06T04:44:39.783Z",
     "timestamp": 1796532279783,
     "isRiskFree": false
-  },
-  "HYPEUSDT": {
-    "symbol": "HYPEUSDT",
-    "entryPrice": 61.16,
-    "openTime": "2026-12-06T04:44:41.347Z",
-    "timestamp": 1796532281347,
-    "isRiskFree": false
   }
 }

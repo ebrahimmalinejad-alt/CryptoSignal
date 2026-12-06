@@ -7068,5 +7068,15 @@
     "openTime": "2026-12-05T01:12:33.439Z",
     "closeTime": "2026-12-06T01:55:33.599Z",
     "reason": "Breakeven Stop"
+  },
+  {
+    "symbol": "HYPEUSDT",
+    "type": "BUY",
+    "entryPrice": 61.16,
+    "exitPrice": 59.44,
+    "pnlPercent": -2.81,
+    "openTime": "2026-12-06T04:44:41.347Z",
+    "closeTime": "2026-12-06T05:55:11.026Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
