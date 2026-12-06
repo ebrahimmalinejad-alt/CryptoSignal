@@ -54,5 +54,12 @@
     "openTime": "2026-12-06T04:44:36.317Z",
     "timestamp": 1796532276317,
     "isRiskFree": false
+  },
+  "WLDUSDT": {
+    "symbol": "WLDUSDT",
+    "entryPrice": 0.1928,
+    "openTime": "2026-12-06T04:44:38.168Z",
+    "timestamp": 1796532278168,
+    "isRiskFree": false
   }
 }
