@@ -7148,5 +7148,15 @@
     "openTime": "2026-12-06T02:36:01.970Z",
     "closeTime": "2026-12-06T15:24:38.411Z",
     "reason": "Take Profit (+5%)"
+  },
+  {
+    "symbol": "XPLUSDT",
+    "type": "BUY",
+    "entryPrice": 0.02663,
+    "exitPrice": 0.02583,
+    "pnlPercent": -3,
+    "openTime": "2026-12-06T15:39:50.187Z",
+    "closeTime": "2026-12-06T16:50:20.820Z",
+    "reason": "Stop Loss (-2.5%)"
   }
 ]
